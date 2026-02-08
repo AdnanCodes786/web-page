@@ -161,7 +161,8 @@ export default function Home() {
                 abjdp123@gmail.com
               </a>
               <a 
-                href="https://t.me/hivemind_adnan_bot" 
+    
+    href="https://t.me/hivemind_adnan_bot" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-zinc-600 hover:text-blue-600 dark:text-zinc-400 dark:hover:text-blue-400 transition-colors"
