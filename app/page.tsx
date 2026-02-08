@@ -158,7 +158,7 @@ export default function Home() {
                 href="mailto:support@summarybot.com" 
                 className="text-sm text-zinc-600 hover:text-blue-600 dark:text-zinc-400 dark:hover:text-blue-400 transition-colors"
               >
-                support@summarybot.com
+                abjdp123@gmail.com
               </a>
               <a 
                 href="https://t.me/hivemind_adnan_bot" 
