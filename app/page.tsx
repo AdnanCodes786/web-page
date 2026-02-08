@@ -55,7 +55,7 @@ export default function Home() {
           {/* Primary CTA - Opens bot in Telegram */}
           <a
             className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-blue-600 px-6 text-white transition-colors hover:bg-blue-700 sm:w-[200px]"
-            href="https://t.me/YOUR_BOT_USERNAME"
+            href="https://t.me/hivemind_adnan_bot"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -161,8 +161,7 @@ export default function Home() {
                 abjdp123@gmail.com
               </a>
               <a 
-    
-    href="https://t.me/hivemind_adnan_bot" 
+                href="https://t.me/hivemind_adnan_bot" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-zinc-600 hover:text-blue-600 dark:text-zinc-400 dark:hover:text-blue-400 transition-colors"
